@@ -213,3 +213,9 @@ Team-Project-The-Last-Knight/
 - **หมายเหตุสถานะโปรเจกต์ตามแผนพัฒนา:**
   - ระบบหลักในเกม (M0–M5, Visual Novel Ending, Shop, Potions, Loot Drops, Windows Build) ถูกพัฒนาและรวมเข้าสาขา `main` แล้ว
   - งานส่วน **M4.1A (Audio Sourcing & `CREDITS.md`)** ถูกสงวนไว้สำหรับการจัดหาไฟล์เสียง SFX/BGM จริงเพิ่มเติม (โดยระบบ `AudioManager.cs` รองรับ Null-safe fallback และเสียงจากแพ็ก `Shadow_Demon_Dragon` ไว้แล้ว)
+ 
+Build & Release (Game Build):
+🎮 ดาวน์โหลดตัวเกม (Windows Standalone x64): https://aldien-rebellion.itch.io/the-last-knight (The-Last-Knight-Windows-Itch.zip)
+หมายเหตุสถานะโปรเจกต์ตามแผนพัฒนา:
+ระบบหลักในเกม (M0–M5, Visual Novel Ending, Shop, Potions, Loot Drops, Windows Build) ถูกพัฒนาและรวมเข้าสาขา main แล้ว
+งานส่วน M4.1A (Audio Sourcing & CREDITS.md) ถูกสงวนไว้สำหรับการจัดหาไฟล์เสียง SFX/BGM จริงเพิ่มเติม (โดยระบบ AudioManager.cs รองรับ Null-safe fallback และเสียงจากแพ็ก Shadow_Demon_Dragon ไว้แล้ว)
